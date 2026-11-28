@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>支持与帮助 · 拾卡</title>
+  <meta name="description" content="拾卡（Shika）支持页面：常见问题、联系方式与上架所需帮助信息。">
+  <style>
+    :root {
+      --bg: #eff0f5;
+      --card: #ffffff;
+      --text: #14161c;
+      --muted: #5c6370;
+      --line: rgba(20, 22, 28, 0.08);
+      --accent: #0f766e;
+      --accent-soft: rgba(15, 118, 110, 0.1);
+      --max: 720px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 28px 20px 64px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      margin-bottom: 28px;
+    }
+    .brand { font-weight: 700; font-size: 18px; letter-spacing: 0.02em; }
+    .brand span { color: var(--muted); font-weight: 500; font-size: 13px; margin-left: 8px; }
+    nav { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; font-weight: 600; }
+    .hero {
+      background: linear-gradient(160deg, #0f766e 0%, #115e59 48%, #0b3b44 100%);
+      color: #fff;
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 32px rgba(15, 118, 110, 0.22);
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.25; }
+    .hero p { margin: 0; color: rgba(255,255,255,0.82); font-size: 15px; }
+    .hero .cta {
+      display: inline-block;
+      margin-top: 18px;
+      background: #fff;
+      color: #0f3f3c;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 16px;
+      border-radius: 12px;
+    }
+    .hero .cta:hover { text-decoration: none; opacity: 0.94; }
+    .grid {
+      display: grid;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    @media (min-width: 640px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 18px 18px 16px;
+      box-shadow: 0 8px 24px rgba(20,22,28,0.04);
+    }
+    .card h2 { margin: 0 0 6px; font-size: 16px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    article {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 8px 24px 28px;
+      box-shadow: 0 8px 24px rgba(20,22,28,0.04);
+    }
+    h2.section {
+      font-size: 18px;
+      margin: 28px 0 10px;
+      padding-top: 8px;
+      border-top: 1px solid var(--line);
+    }
+    article > h2.section:first-child { border-top: 0; margin-top: 20px; }
+    details {
+      border-top: 1px solid var(--line);
+      padding: 14px 0;
+    }
+    details:first-of-type { border-top: 0; }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 15px;
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; float: right; color: var(--muted); font-weight: 500; }
+    details[open] summary::after { content: "–"; }
+    details p { margin: 10px 0 0; font-size: 14px; color: #22262f; }
+    ul { padding-left: 1.2em; margin: 8px 0; }
+    li { margin: 6px 0; font-size: 15px; color: #22262f; }
+    .note {
+      background: var(--accent-soft);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: #134e4a;
+      font-size: 14px;
+      margin: 12px 0 0;
+    }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">拾卡<span>Shika</span></div>
+      <nav>
+        <a href="./sub-privacy.html">隐私政策</a>
+        <a href="./sub-terms.html">使用条款</a>
+        <a href="./sub-support.html" aria-current="page">支持</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>支持与帮助</h1>
+      <p>订阅本应带来便利，而不是成为被遗忘的支出。遇到录入、提醒、备份或会员问题时，欢迎联系我们。</p>
+      <a class="cta" href="mailto:feedback@shika.app?subject=%E6%8B%BE%E5%8D%A1%E6%94%AF%E6%8C%81%E8%AF%B7%E6%B1%82">发送邮件：feedback@shika.app</a>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h2>产品</h2>
+        <p>拾卡 · iOS 订阅与账号管理<br>本地优先，续费前提醒</p>
+      </div>
+      <div class="card">
+        <h2>联系</h2>
+        <p>邮箱 <a href="mailto:feedback@shika.app">feedback@shika.app</a><br>通常在 1–3 个工作日内回复</p>
+      </div>
+    </div>
+
+    <article>
+      <h2 class="section">反馈时请尽量附上</h2>
+      <ul>
+        <li>设备型号与 iOS 版本</li>
+        <li>拾卡版本号（设置 → 关于）</li>
+        <li>问题发生的步骤与期望结果</li>
+        <li>如有截图或录屏更有帮助（请打码完整账号）</li>
+      </ul>
+      <p class="note">我们不会要求你发送密码。反馈邮件中请避免粘贴完整敏感账号；应用内也默认以脱敏方式展示。</p>
+
+      <h2 class="section">常见问题</h2>
+
+      <details open>
+        <summary>数据保存在哪里？会不会上传？</summary>
+        <p>卡包内容默认保存在本机。我们不会为了运营目的自动上传你的订阅与账号记录。详情见 <a href="./sub-privacy.html">隐私政策</a>。</p>
+      </details>
+
+      <details>
+        <summary>收不到续费通知？</summary>
+        <p>请到系统设置中确认已允许拾卡发送通知，并在订阅详情中开启对应提醒。系统省电、勿扰或通知配额也可能影响送达，建议同时查看应用内的续费与到期信息。</p>
+      </details>
+
+      <details>
+        <summary>如何备份或换机？</summary>
+        <p>打开设置 → 数据管理 → 导出备份，保存 JSON 文件。在新设备安装拾卡后，使用「导入备份」并确认替换。导入会覆盖当前本机数据，请先确认目标设备内容。</p>
+      </details>
+
+      <details>
+        <summary>如何清空全部数据？</summary>
+        <p>设置 → 数据管理 → 清空全部数据。此操作会删除本机卡片、关联关系与待发送通知，且不可恢复，请先导出备份。</p>
+      </details>
+
+      <details>
+        <summary>拾卡 Pro / 恢复购买</summary>
+        <p>付费与退款由 Apple 处理。若已购买但权益未显示，可在 Pro 页面使用「恢复购买」。仍异常时，请将 Apple 订单截图（隐藏隐私）连同设备信息发至支持邮箱。</p>
+      </details>
+
+      <details>
+        <summary>第三方品牌图标是什么关系？</summary>
+        <p>仅用于帮助你辨认订阅服务，不代表拾卡与这些品牌存在合作或隶属关系。商标归各自权利人所有。</p>
+      </details>
+
+      <h2 class="section">法律信息</h2>
+      <ul>
+        <li><a href="./sub-privacy.html">隐私政策</a>（App Store 隐私政策链接可用）</li>
+        <li><a href="./sub-terms.html">使用条款</a></li>
+      </ul>
+      <p>本页可作为 App Store Connect 的「支持网址（Support URL）」使用。</p>
+    </article>
+
+    <footer>© 2026 拾卡 Shika · <a href="./sub-privacy.html">隐私政策</a> · <a href="./sub-terms.html">使用条款</a></footer>
+  </div>
+</body>
+</html>
