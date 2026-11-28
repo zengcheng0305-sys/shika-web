@@ -4,156 +4,193 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>使用条款 · 拾卡</title>
-  <meta name="description" content="拾卡（Shika）使用条款：说明使用本应用须遵守的规则与责任边界。">
+  <meta name="description" content="拾卡（Shika）使用条款。">
+  <link rel="stylesheet" href="./site.css">
   <style>
     :root {
-      --bg: #eff0f5;
-      --card: #ffffff;
-      --text: #14161c;
-      --muted: #5c6370;
-      --line: rgba(20, 22, 28, 0.08);
-      --accent: #0f766e;
-      --accent-soft: rgba(15, 118, 110, 0.1);
-      --max: 720px;
+      --bg: #eff0f5; --card: #ffffff; --text: #14161c; --muted: #5c6370;
+      --line: rgba(20, 22, 28, 0.08); --accent: #0f766e; --accent-soft: rgba(15, 118, 110, 0.1); --max: 720px;
     }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .wrap { max-width: var(--max); margin: 0 auto; padding: 28px 20px 64px; }
-    header {
-      display: flex; align-items: center; justify-content: space-between; gap: 16px;
-      margin-bottom: 28px;
-    }
-    .brand { font-weight: 700; font-size: 18px; letter-spacing: 0.02em; }
+    header { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+    .brand { font-weight: 700; font-size: 18px; color: inherit; }
     .brand span { color: var(--muted); font-weight: 500; font-size: 13px; margin-left: 8px; }
-    nav { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; font-weight: 600; }
-    .hero {
-      background: var(--card);
-      border-radius: 20px;
-      padding: 28px 24px;
-      box-shadow: 0 1px 0 rgba(255,255,255,0.8) inset, 0 8px 24px rgba(20,22,28,0.04);
-      margin-bottom: 20px;
-    }
+    nav { display: flex; gap: 14px; flex-wrap: wrap; justify-content: flex-end; font-size: 13px; font-weight: 600; }
+    .hero, article { background: var(--card); border-radius: 20px; box-shadow: 0 8px 24px rgba(20,22,28,0.04); }
+    .hero { padding: 28px 24px; margin-bottom: 20px; }
     h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.25; }
     .meta { color: var(--muted); font-size: 14px; }
-    article {
-      background: var(--card);
-      border-radius: 20px;
-      padding: 8px 24px 28px;
-      box-shadow: 0 8px 24px rgba(20,22,28,0.04);
-    }
-    h2 {
-      font-size: 18px;
-      margin: 28px 0 10px;
-      padding-top: 8px;
-      border-top: 1px solid var(--line);
-    }
+    article { padding: 8px 24px 28px; }
+    h2 { font-size: 18px; margin: 28px 0 10px; padding-top: 8px; border-top: 1px solid var(--line); }
     article > h2:first-child { border-top: 0; margin-top: 20px; }
     p, li { font-size: 15px; color: #22262f; }
     ul { padding-left: 1.2em; margin: 8px 0; }
     li { margin: 6px 0; }
-    .note {
-      background: var(--accent-soft);
-      border-radius: 12px;
-      padding: 12px 14px;
-      color: #134e4a;
-      font-size: 14px;
-      margin: 12px 0 0;
-    }
-    footer {
-      margin-top: 28px;
-      color: var(--muted);
-      font-size: 13px;
-      text-align: center;
-    }
+    .note { background: var(--accent-soft); border-radius: 12px; padding: 12px 14px; color: #134e4a; font-size: 14px; margin: 12px 0 0; }
+    footer { margin-top: 28px; color: var(--muted); font-size: 13px; text-align: center; }
   </style>
 </head>
-<body>
+<body data-page="terms">
   <div class="wrap">
     <header>
-      <div class="brand">拾卡<span>Shika</span></div>
-      <nav>
-        <a href="./sub-privacy.html">隐私政策</a>
-        <a href="./sub-terms.html" aria-current="page">使用条款</a>
-        <a href="./sub-support.html">支持</a>
-      </nav>
+      <a class="brand" href="./sub-support.html">拾卡<span>Shika</span></a>
+      <div class="header-tools">
+        <label class="lang-switch">
+          <select id="langSelect" aria-label="Language">
+            <option value="zh-CN">简体中文</option>
+            <option value="zh-TW">繁體中文</option>
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+          </select>
+        </label>
+        <nav>
+          <a href="./sub-privacy.html" data-nav="privacy">隐私政策</a>
+          <a href="./sub-terms.html" data-nav="terms" aria-current="page">使用条款</a>
+          <a href="./sub-support.html" data-nav="support">支持</a>
+        </nav>
+      </div>
     </header>
 
-    <section class="hero">
-      <h1>使用条款</h1>
-      <p class="meta">生效日期：2026 年 11 月 22 日 · 适用于 iOS 应用「拾卡」</p>
-      <p class="note">使用拾卡即表示你已阅读并同意本条款及《隐私政策》。若不同意，请勿下载、安装或继续使用本应用。</p>
-    </section>
+    <div class="lang-panel" data-lang="zh-CN">
+      <section class="hero">
+        <h1>使用条款</h1>
+        <p class="meta">生效日期：2026 年 11 月 22 日 · 适用于 iOS 应用「拾卡」</p>
+        <p class="note">使用拾卡即表示你已阅读并同意本条款及《隐私政策》。若不同意，请勿下载、安装或继续使用本应用。</p>
+      </section>
+      <article>
+        <h2>1. 服务说明</h2>
+        <p>拾卡提供订阅、账号与权益的本地管理工具，包括记录整理、关联查看、续费提醒、基础分析，以及可选的 Pro 能力。拾卡是个人效率工具，不构成财务、法律或投资建议，也不替代各服务商的官方账单。</p>
+        <h2>2. 账户与设备</h2>
+        <ul>
+          <li>你无需注册拾卡账号即可在本机使用核心功能。</li>
+          <li>你应妥善保管设备、系统备份与导出的备份文件。</li>
+          <li>因设备丢失或主动分享备份导致的风险，由你自行承担。</li>
+        </ul>
+        <h2>3. 可接受使用</h2>
+        <ul>
+          <li>不得将本应用用于违法、欺诈或侵害他人权益</li>
+          <li>不得破解、绕过技术限制（法律允许的除外）</li>
+          <li>不得滥用反馈渠道进行骚扰</li>
+          <li>不得录入你无权处理的他人敏感信息</li>
+        </ul>
+        <h2>4. 内容与第三方标识</h2>
+        <p>你对自行录入的内容负责。应用中的第三方名称与标识仅用于辨认，不表示我们与相关品牌存在隶属、赞助或合作关系。金额与日期以你的录入为准，可能与官方不一致。</p>
+        <h2>5. 订阅、购买与退款</h2>
+        <p>付费通过 Apple App Store 完成。价格、续订、取消与退款适用 Apple 的规则。我们无法绕过 Apple 直接处理支付纠纷。「恢复购买」用于在符合条件的设备上恢复已购项目。</p>
+        <h2>6. 提醒与系统限制</h2>
+        <p>本地通知依赖系统授权与设备状态。即使已开启提醒，仍可能因勿扰、省电或系统限制未能送达。请不要完全依赖拾卡提醒做出不可逆决定。</p>
+        <h2>7. 免责声明</h2>
+        <p>应用按「现状」提供。在法律允许的范围内，我们不保证服务不中断或无错误。因录入错误、备份丢失、系统故障或第三方变更造成的损失，我们在法律允许范围内不承担责任。</p>
+        <h2>8. 知识产权</h2>
+        <p>拾卡的名称、图标、界面与代码受法律保护。你保留对自己录入内容的权利。</p>
+        <h2>9. 变更与终止</h2>
+        <p>我们可能更新功能与本条款。你可以随时停止使用并删除应用及本地数据。</p>
+        <h2>10. 适用法律与联系</h2>
+        <p>在不与强制性消费者保护法冲突的前提下，本条款适用中华人民共和国法律。争议应先友好协商。</p>
+        <p>联系邮箱：<a href="mailto:2368071225@qq.com?subject=%E6%8B%BE%E5%8D%A1%E4%BD%BF%E7%94%A8%E6%9D%A1%E6%AC%BE">2368071225@qq.com</a><br>
+        <a href="./sub-privacy.html">隐私政策</a> · <a href="./sub-support.html">支持</a></p>
+      </article>
+      <footer>© 2026 拾卡 Shika · <a href="./sub-privacy.html">隐私政策</a> · <a href="./sub-support.html">支持</a></footer>
+    </div>
 
-    <article>
-      <h2>1. 服务说明</h2>
-      <p>拾卡提供订阅、账号与权益的本地管理工具，包括记录整理、关联查看、续费提醒、基础分析，以及可选的 Pro 能力。拾卡是个人效率工具，不构成财务、法律或投资建议，也不替代各服务商的官方账单或合同。</p>
+    <div class="lang-panel" data-lang="zh-TW" hidden>
+      <section class="hero">
+        <h1>使用條款</h1>
+        <p class="meta">生效日期：2026 年 11 月 22 日 · 適用於 iOS 應用「拾卡」</p>
+        <p class="note">使用拾卡即表示你已閱讀並同意本條款及《隱私政策》。</p>
+      </section>
+      <article>
+        <h2>1. 服務說明</h2>
+        <p>拾卡提供訂閱、帳號與權益的本機管理工具，不構成財務、法律或投資建議，也不取代服務商的官方帳單。</p>
+        <h2>2. 帳戶與裝置</h2>
+        <p>核心功能無需註冊拾卡帳號。請自行保管裝置與匯出的備份。因裝置遺失或主動分享備份造成的風險由你承擔。</p>
+        <h2>3. 可接受使用</h2>
+        <p>不得用於違法或侵害他人，不得破解技術限制，不得濫用回饋管道，不得輸入你無權處理的他人敏感資訊。</p>
+        <h2>5. 購買與退款</h2>
+        <p>付費透過 Apple App Store 完成。價格、續訂、取消與退款適用 Apple 規則。我們無法繞過 Apple 處理付款爭議。</p>
+        <h2>6. 提醒</h2>
+        <p>本機通知受系統授權與裝置狀態影響，可能無法準時送達。</p>
+        <h2>7. 免責</h2>
+        <p>應用依「現況」提供。法律允許範圍內，我們不保證不中斷或無錯誤。</p>
+        <h2>10. 聯絡</h2>
+        <p>信箱：<a href="mailto:2368071225@qq.com">2368071225@qq.com</a></p>
+      </article>
+      <footer>© 2026 拾卡 Shika · <a href="./sub-privacy.html">隱私政策</a> · <a href="./sub-support.html">支援</a></footer>
+    </div>
 
-      <h2>2. 账户与设备</h2>
-      <ul>
-        <li>你无需注册拾卡账号即可在本机使用核心功能（以实际版本为准）。</li>
-        <li>你应妥善保管设备解锁方式、系统备份与导出的备份文件。</li>
-        <li>因设备丢失、未加密备份外泄、主动分享备份等导致的数据泄露风险，由你自行承担。</li>
-      </ul>
+    <div class="lang-panel" data-lang="en" hidden>
+      <section class="hero">
+        <h1>Terms of Use</h1>
+        <p class="meta">Effective November 22, 2026 · iOS app “Shika” (拾卡)</p>
+        <p class="note">By using Shika you agree to these terms and the Privacy Policy. If you do not agree, do not install or continue using the app.</p>
+      </section>
+      <article>
+        <h2>1. The service</h2>
+        <p>Shika is a local tool for subscriptions, accounts, and benefits, including reminders, basic analysis, and optional Pro features. It is a personal organizer. It is not financial, legal, or investment advice, and it does not replace an official bill.</p>
+        <h2>2. Your device</h2>
+        <p>Core features do not require a Shika account. You are responsible for your device and exported backups. Loss from a lost device or a backup you share is yours.</p>
+        <h2>3. Acceptable use</h2>
+        <p>Do not use the app for illegal or harmful purposes, bypass technical limits where the law does not allow it, abuse support channels, or enter other people’s sensitive data without the right to do so.</p>
+        <h2>4. Third-party marks</h2>
+        <p>Names and logos of other services help you recognize a subscription. They do not mean we are affiliated with those brands. Amounts and dates follow what you enter and may differ from the official record.</p>
+        <h2>5. Purchases and refunds</h2>
+        <p>Paid features are sold by Apple. Pricing, renewal, cancellation, and refunds follow Apple’s rules. We cannot settle payment disputes outside Apple. Restore Purchases restores eligible purchases on a device.</p>
+        <h2>6. Reminders</h2>
+        <p>Local notifications depend on system permission and device state. They may not arrive on time. Do not rely on Shika alone for irreversible decisions.</p>
+        <h2>7. Disclaimer</h2>
+        <p>The app is provided as is. To the extent the law allows, we do not guarantee uninterrupted or error-free service, and we are not liable for loss from bad entries, lost backups, system failures, or third-party changes.</p>
+        <h2>8. Intellectual property</h2>
+        <p>The Shika name, icon, interface, and code are protected. You keep rights to content you enter.</p>
+        <h2>10. Law and contact</h2>
+        <p>Where it does not conflict with mandatory consumer law, these terms are governed by the laws of the People’s Republic of China. Please try to resolve disputes in good faith first.</p>
+        <p>Email: <a href="mailto:2368071225@qq.com?subject=Shika%20terms">2368071225@qq.com</a></p>
+      </article>
+      <footer>© 2026 Shika · <a href="./sub-privacy.html">Privacy</a> · <a href="./sub-support.html">Support</a></footer>
+    </div>
 
-      <h2>3. 可接受使用</h2>
-      <p>你同意不会：</p>
-      <ul>
-        <li>将本应用用于违法、欺诈或侵害他人权益的目的</li>
-        <li>反向工程、破解、绕过技术限制或干扰服务正常运行（法律允许的除外）</li>
-        <li>滥用通知、评分、反馈等渠道进行骚扰或恶意攻击</li>
-        <li>上传或录入你无权处理的他人敏感信息</li>
-      </ul>
+    <div class="lang-panel" data-lang="ja" hidden>
+      <section class="hero">
+        <h1>利用規約</h1>
+        <p class="meta">施行日：2026年11月22日 · iOS アプリ「拾卡」</p>
+        <p class="note">拾卡を使うことで、本規約とプライバシーポリシーに同意したものとみなします。</p>
+      </section>
+      <article>
+        <h2>1. サービス</h2>
+        <p>拾卡はサブスクリプション等を端末内で管理する個人向けツールです。財務・法律・投資の助言ではなく、公式の請求書の代わりにもなりません。</p>
+        <h2>5. 購入と返金</h2>
+        <p>有料機能は Apple が販売します。価格、更新、解約、返金は Apple の規則に従います。</p>
+        <h2>6. 通知</h2>
+        <p>ローカル通知は端末の状態に依存し、届かないことがあります。</p>
+        <h2>10. 連絡先</h2>
+        <p>メール：<a href="mailto:2368071225@qq.com">2368071225@qq.com</a></p>
+      </article>
+      <footer>© 2026 拾卡 Shika · <a href="./sub-privacy.html">プライバシー</a> · <a href="./sub-support.html">サポート</a></footer>
+    </div>
 
-      <h2>4. 内容与第三方标识</h2>
-      <ul>
-        <li>你对自行录入的内容负责，并保证拥有相应权利或授权。</li>
-        <li>应用中的第三方服务名称、商标与标识仅用于辨认订阅或账号来源，不表示我们与相关品牌存在隶属、授权、赞助或合作关系。</li>
-        <li>第三方服务的价格、权益与条款以其官方为准；拾卡中的金额、日期与状态可能因你录入不完整而与官方不一致。</li>
-      </ul>
-
-      <h2>5. 订阅、购买与退款</h2>
-      <ul>
-        <li>若提供付费功能，购买通过 Apple App Store 完成，价格、续订、取消与退款适用 Apple 当时有效的规则与流程。</li>
-        <li>除非法律另有强制要求，付费功能的具体权益以购买时应用内展示及 Apple 订单信息为准。</li>
-        <li>「恢复购买」用于在符合条件的设备上恢复你已购项目；我们无法绕过 Apple 直接处理支付纠纷。</li>
-      </ul>
-
-      <h2>6. 提醒与系统限制</h2>
-      <p>本地通知依赖系统授权与设备状态（如低电量模式、网络、勿扰、系统通知配额等）。即使你已开启提醒，仍可能因系统限制未能按时送达。请以应用内展示与各服务商官方通知为准，不要完全依赖拾卡提醒做出不可逆决定。</p>
-
-      <h2>7. 免责声明</h2>
-      <ul>
-        <li>应用按「现状」提供。在法律允许的最大范围内，我们不保证服务不中断、无错误或完全满足你的特定目的。</li>
-        <li>因数据录入错误、备份丢失、系统故障、第三方服务变更或不可抗力造成的损失，我们在法律允许范围内不承担责任。</li>
-        <li>对间接、附带、惩罚性或后果性损害的责任，以适用法律允许的范围为限。</li>
-      </ul>
-
-      <h2>8. 知识产权</h2>
-      <p>拾卡的名称、图标、界面、文案与代码等受知识产权法律保护。未经书面许可，不得复制、修改、传播或用于商业用途（法律明确允许的除外）。你保留对自己录入内容的权利。</p>
-
-      <h2>9. 变更与终止</h2>
-      <ul>
-        <li>我们可能更新应用功能与本条款；重大变更将通过合理方式提示。</li>
-        <li>你可随时停止使用并删除应用及本地数据。</li>
-        <li>若你严重违反本条款，我们可能限制对相关在线能力（如支持渠道）的使用。</li>
-      </ul>
-
-      <h2>10. 适用法律与联系</h2>
-      <p>本条款的解释与争议解决，在不与强制性消费者保护法冲突的前提下，适用中华人民共和国法律。争议应首先友好协商；协商不成的，提交有管辖权的人民法院处理。</p>
-      <p>联系邮箱：<a href="mailto:feedback@shika.app?subject=%E6%8B%BE%E5%8D%A1%E4%BD%BF%E7%94%A8%E6%9D%A1%E6%AC%BE">feedback@shika.app</a><br>
-      隐私政策：<a href="./sub-privacy.html">sub-privacy.html</a> · 支持：<a href="./sub-support.html">sub-support.html</a></p>
-    </article>
-
-    <footer>© 2026 拾卡 Shika · <a href="./sub-privacy.html">隐私政策</a> · <a href="./sub-support.html">支持</a></footer>
+    <div class="lang-panel" data-lang="ko" hidden>
+      <section class="hero">
+        <h1>이용약관</h1>
+        <p class="meta">시행일: 2026년 11월 22일 · iOS 앱 「拾卡」</p>
+        <p class="note">拾卡를 사용하면 본 약관과 개인정보 처리방침에 동의한 것으로 봅니다.</p>
+      </section>
+      <article>
+        <h2>1. 서비스</h2>
+        <p>拾卡는 구독 등을 기기에 기록하는 개인 도구입니다. 재무·법률·투자 조언이 아니며 공식 청구서를 대체하지 않습니다.</p>
+        <h2>5. 구매와 환불</h2>
+        <p>유료 기능은 Apple이 판매합니다. 가격, 갱신, 해지, 환불은 Apple 규칙을 따릅니다.</p>
+        <h2>6. 알림</h2>
+        <p>로컬 알림은 기기 상태에 따라 전달되지 않을 수 있습니다.</p>
+        <h2>10. 연락처</h2>
+        <p>이메일: <a href="mailto:2368071225@qq.com">2368071225@qq.com</a></p>
+      </article>
+      <footer>© 2026 拾卡 Shika · <a href="./sub-privacy.html">개인정보</a> · <a href="./sub-support.html">지원</a></footer>
+    </div>
   </div>
+  <script src="./i18n.js"></script>
 </body>
 </html>

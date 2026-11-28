@@ -5,170 +5,289 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>隐私政策 · 拾卡</title>
   <meta name="description" content="拾卡（Shika）隐私政策：说明我们如何处理本地数据、通知与账号信息。">
+  <link rel="stylesheet" href="./site.css">
   <style>
     :root {
-      --bg: #eff0f5;
-      --card: #ffffff;
-      --text: #14161c;
-      --muted: #5c6370;
-      --line: rgba(20, 22, 28, 0.08);
-      --accent: #0f766e;
-      --accent-soft: rgba(15, 118, 110, 0.1);
-      --max: 720px;
+      --bg: #eff0f5; --card: #ffffff; --text: #14161c; --muted: #5c6370;
+      --line: rgba(20, 22, 28, 0.08); --accent: #0f766e; --accent-soft: rgba(15, 118, 110, 0.1); --max: 720px;
     }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .wrap { max-width: var(--max); margin: 0 auto; padding: 28px 20px 64px; }
-    header {
-      display: flex; align-items: center; justify-content: space-between; gap: 16px;
-      margin-bottom: 28px;
-    }
-    .brand { font-weight: 700; font-size: 18px; letter-spacing: 0.02em; }
+    header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+    .brand { font-weight: 700; font-size: 18px; letter-spacing: 0.02em; color: inherit; }
     .brand span { color: var(--muted); font-weight: 500; font-size: 13px; margin-left: 8px; }
-    nav { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; font-weight: 600; }
-    .hero {
-      background: var(--card);
-      border-radius: 20px;
-      padding: 28px 24px;
-      box-shadow: 0 1px 0 rgba(255,255,255,0.8) inset, 0 8px 24px rgba(20,22,28,0.04);
-      margin-bottom: 20px;
-    }
+    nav { display: flex; gap: 14px; flex-wrap: wrap; justify-content: flex-end; font-size: 13px; font-weight: 600; }
+    .hero, article { background: var(--card); border-radius: 20px; box-shadow: 0 8px 24px rgba(20,22,28,0.04); }
+    .hero { padding: 28px 24px; margin-bottom: 20px; box-shadow: 0 1px 0 rgba(255,255,255,0.8) inset, 0 8px 24px rgba(20,22,28,0.04); }
     h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.25; }
     .meta { color: var(--muted); font-size: 14px; }
-    article {
-      background: var(--card);
-      border-radius: 20px;
-      padding: 8px 24px 28px;
-      box-shadow: 0 8px 24px rgba(20,22,28,0.04);
-    }
-    h2 {
-      font-size: 18px;
-      margin: 28px 0 10px;
-      padding-top: 8px;
-      border-top: 1px solid var(--line);
-    }
+    article { padding: 8px 24px 28px; }
+    h2 { font-size: 18px; margin: 28px 0 10px; padding-top: 8px; border-top: 1px solid var(--line); }
     article > h2:first-child { border-top: 0; margin-top: 20px; }
     h3 { font-size: 15px; margin: 18px 0 6px; }
     p, li { font-size: 15px; color: #22262f; }
     ul { padding-left: 1.2em; margin: 8px 0; }
     li { margin: 6px 0; }
-    .note {
-      background: var(--accent-soft);
-      border-radius: 12px;
-      padding: 12px 14px;
-      color: #134e4a;
-      font-size: 14px;
-      margin: 12px 0 0;
-    }
-    footer {
-      margin-top: 28px;
-      color: var(--muted);
-      font-size: 13px;
-      text-align: center;
-    }
+    .note { background: var(--accent-soft); border-radius: 12px; padding: 12px 14px; color: #134e4a; font-size: 14px; margin: 12px 0 0; }
+    footer { margin-top: 28px; color: var(--muted); font-size: 13px; text-align: center; }
   </style>
 </head>
-<body>
+<body data-page="privacy">
   <div class="wrap">
     <header>
-      <div class="brand">拾卡<span>Shika</span></div>
-      <nav>
-        <a href="./sub-privacy.html" aria-current="page">隐私政策</a>
-        <a href="./sub-terms.html">使用条款</a>
-        <a href="./sub-support.html">支持</a>
-      </nav>
+      <a class="brand" href="./sub-support.html">拾卡<span>Shika</span></a>
+      <div class="header-tools">
+        <label class="lang-switch">
+          <select id="langSelect" aria-label="Language">
+            <option value="zh-CN">简体中文</option>
+            <option value="zh-TW">繁體中文</option>
+            <option value="en">English</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+          </select>
+        </label>
+        <nav>
+          <a href="./sub-privacy.html" data-nav="privacy" aria-current="page">隐私政策</a>
+          <a href="./sub-terms.html" data-nav="terms">使用条款</a>
+          <a href="./sub-support.html" data-nav="support">支持</a>
+        </nav>
+      </div>
     </header>
 
-    <section class="hero">
-      <h1>隐私政策</h1>
-      <p class="meta">生效日期：2026 年 11 月 22 日 · 适用于 iOS 应用「拾卡」</p>
-      <p class="note">拾卡以本地优先为设计原则。你的订阅、账号与权益记录默认保存在本机，我们不会为了运营目的主动收集或上传你的卡包内容。</p>
-    </section>
+    <div class="lang-panel" data-lang="zh-CN">
+      <section class="hero">
+        <h1>隐私政策</h1>
+        <p class="meta">生效日期：2026 年 11 月 22 日 · 适用于 iOS 应用「拾卡」</p>
+        <p class="note">拾卡以本地优先为设计原则。你的订阅、账号与权益记录默认保存在本机，我们不会为了运营目的主动收集或上传你的卡包内容。</p>
+      </section>
+      <article>
+        <h2>1. 我们是谁</h2>
+        <p>「拾卡」（英文名 Shika）是一款帮助你管理订阅、账号与权益的 iOS 应用。本政策说明应用如何处理与隐私相关的信息。如有疑问，请通过 <a href="mailto:2368071225@qq.com">2368071225@qq.com</a> 联系我们。</p>
+        <h2>2. 我们处理哪些信息</h2>
+        <h3>2.1 你主动录入的内容（本地保存）</h3>
+        <ul>
+          <li>订阅、邮箱、手机号、权益等卡片信息（名称、金额、周期、日期、备注等）</li>
+          <li>账号值、关联关系、付款记录、图标与分类等你自行填写或选择的数据</li>
+          <li>导出/导入时生成或读取的本地备份文件</li>
+        </ul>
+        <p>上述内容默认保存在你的设备本地存储中，用于在 App 内展示与提醒，不会自动同步到我们的服务器。</p>
+        <h3>2.2 系统权限相关信息</h3>
+        <ul>
+          <li><strong>通知</strong>：在你授权后，用于续费、试用结束等本地提醒。通知内容尽量只包含服务名与事件日期，不包含完整账号。</li>
+          <li><strong>照片</strong>（如你使用自定义图标或卡面）：仅用于你选择的图片，不会上传。</li>
+        </ul>
+        <h3>2.3 设备与诊断信息</h3>
+        <p>我们可能通过 Apple 提供的标准机制（例如 App Store、系统崩溃报告）接收与应用稳定性相关的匿名或去标识化诊断信息。我们不会主动把你的账号完整值写入日志或诊断附件。</p>
+        <h3>2.4 购买与会员（如开通）</h3>
+        <p>若你购买拾卡 Pro 或相关订阅，交易由 Apple 处理。我们可能收到购买状态、产品标识与恢复购买所需的凭证信息，用于解锁功能，不会收到你的完整银行卡号。</p>
+        <h3>2.5 iCloud 同步（可选，Pro）</h3>
+        <p>若你开启「iCloud 同步」，卡包快照会通过 Apple 的 iCloud 键值存储保存在<strong>你自己的 iCloud 账号</strong>中，用于多设备同步。该数据由 Apple 托管，我们无法访问。你可随时在设置中关闭同步；关闭后本机仍保留本地副本。</p>
+        <h2>3. 我们如何使用信息</h2>
+        <ul>
+          <li>在设备上提供卡包、分析、提醒、导入导出等功能</li>
+          <li>根据你的设置显示脱敏账号、币种与外观偏好</li>
+          <li>响应你的反馈与支持请求（仅在你主动联系时）</li>
+          <li>履行法律义务，或保护用户与服务安全</li>
+        </ul>
+        <h2>4. 存储、安全与备份</h2>
+        <ul>
+          <li>本地数据使用系统提供的文件保护能力写入设备。</li>
+          <li>若你主动开启 Pro 的 iCloud 同步，同步快照会写入你的 iCloud 私有空间（见 2.5）。</li>
+          <li>你可自行导出 JSON 备份。备份文件由你保管。</li>
+          <li>卸载应用或使用「清空全部数据」将删除本机卡包内容与相关待发送通知。</li>
+        </ul>
+        <h2>5. 分享与第三方</h2>
+        <ul>
+          <li>我们不会出售你的个人信息。</li>
+          <li>除非法律要求、保护重大合法权益，或你明确指示，我们不会向第三方披露你的卡包内容。</li>
+          <li>应用内的第三方名称与标识仅用于辨认订阅，不代表合作或隶属关系。</li>
+        </ul>
+        <h2>6. 儿童隐私</h2>
+        <p>拾卡不面向 13 岁以下儿童提供服务。若你认为我们可能在不知情的情况下处理了儿童的个人信息，请联系我们。</p>
+        <h2>7. 你的选择</h2>
+        <ul>
+          <li>可在系统设置中关闭通知权限</li>
+          <li>可随时编辑、删除单条记录，或清空全部本地数据</li>
+          <li>可通过导出备份自行迁移或留存数据</li>
+          <li>可通过邮件联系我们，行使查阅、更正、删除等权利（针对我们实际持有的信息，例如你发来的邮件）</li>
+        </ul>
+        <h2>8. 跨境与适用范围</h2>
+        <p>核心数据默认留在你的设备。若你通过邮件主动联系我们，该邮件可能在我们处理支持请求所在的地区被阅读。本政策适用于官方发布的拾卡 iOS 应用。</p>
+        <h2>9. 政策更新</h2>
+        <p>我们可能更新本政策，并通过本页更新日期或其他合理方式提示。若你不同意更新，请停止使用并删除应用内数据。</p>
+        <h2>10. 联系我们</h2>
+        <p>邮箱：<a href="mailto:2368071225@qq.com?subject=%E6%8B%BE%E5%8D%A1%E9%9A%90%E7%A7%81%E9%97%AE%E9%A2%98">2368071225@qq.com</a><br>支持页面：<a href="./sub-support.html">支持</a></p>
+      </article>
+      <footer>© 2026 拾卡 Shika · <a href="./sub-terms.html">使用条款</a> · <a href="./sub-support.html">支持</a></footer>
+    </div>
 
-    <article>
-      <h2>1. 我们是谁</h2>
-      <p>「拾卡」（英文名 Shika）是一款帮助你管理订阅、账号与权益的 iOS 应用。本政策说明应用如何处理与隐私相关的信息。如有疑问，请通过 <a href="mailto:feedback@shika.app">feedback@shika.app</a> 联系我们。</p>
+    <div class="lang-panel" data-lang="zh-TW" hidden>
+      <section class="hero">
+        <h1>隱私政策</h1>
+        <p class="meta">生效日期：2026 年 11 月 22 日 · 適用於 iOS 應用「拾卡」</p>
+        <p class="note">拾卡以本機優先為設計原則。你的訂閱、帳號與權益記錄預設保存在本機，我們不會為了營運目的主動收集或上傳你的卡包內容。</p>
+      </section>
+      <article>
+        <h2>1. 我們是誰</h2>
+        <p>「拾卡」（英文名 Shika）是一款幫助你管理訂閱、帳號與權益的 iOS 應用。如有疑問，請透過 <a href="mailto:2368071225@qq.com">2368071225@qq.com</a> 聯絡我們。</p>
+        <h2>2. 我們處理哪些資訊</h2>
+        <h3>2.1 你主動輸入的內容（本機保存）</h3>
+        <ul>
+          <li>訂閱、信箱、手機號碼、權益等卡片資訊</li>
+          <li>帳號、關聯、付款紀錄、圖示與分類</li>
+          <li>匯出／匯入時的本機備份檔</li>
+        </ul>
+        <p>上述內容預設保存在你的裝置，不會自動同步到我們的伺服器。</p>
+        <h3>2.2 系統權限</h3>
+        <ul>
+          <li><strong>通知</strong>：經你授權後，用於續費與試用結束等本機提醒，不包含完整帳號。</li>
+          <li><strong>照片</strong>：僅用於你選擇的圖示或卡面，不會上傳。</li>
+        </ul>
+        <h3>2.3 裝置與診斷</h3>
+        <p>我們可能透過 Apple 的標準機制收到與穩定性相關的匿名或去識別化診斷資訊。</p>
+        <h3>2.4 購買與會員</h3>
+        <p>交易由 Apple 處理。我們可能收到購買狀態與恢復購買所需憑證，不會收到完整卡號。</p>
+        <h3>2.5 iCloud 同步（可選，Pro）</h3>
+        <p>若你開啟 iCloud 同步，卡包快照會存在<strong>你自己的 iCloud 帳號</strong>，由 Apple 託管，我們無法存取。</p>
+        <h2>3. 我們如何使用資訊</h2>
+        <ul><li>在裝置上提供卡包、分析、提醒與匯入匯出</li><li>回應你主動提出的支援請求</li><li>履行法律義務</li></ul>
+        <h2>4. 儲存與備份</h2>
+        <p>你可以自行匯出 JSON 備份。解除安裝或「清空全部資料」會刪除本機卡包。</p>
+        <h2>5. 分享與第三方</h2>
+        <p>我們不會出售你的個人資訊，也不會在未經你指示或法律要求時向第三方揭露卡包內容。</p>
+        <h2>6. 兒童隱私</h2>
+        <p>拾卡不面向 13 歲以下兒童。</p>
+        <h2>7. 你的選擇</h2>
+        <p>你可以關閉通知、編輯或刪除紀錄、匯出備份，或來信行使查閱、更正、刪除權利。</p>
+        <h2>8. 適用範圍</h2>
+        <p>本政策適用於官方發布的拾卡 iOS 應用。</p>
+        <h2>9. 政策更新</h2>
+        <p>重大變更會透過本頁日期或其他合理方式提示。</p>
+        <h2>10. 聯絡我們</h2>
+        <p>信箱：<a href="mailto:2368071225@qq.com">2368071225@qq.com</a></p>
+      </article>
+      <footer>© 2026 拾卡 Shika · <a href="./sub-terms.html">使用條款</a> · <a href="./sub-support.html">支援</a></footer>
+    </div>
 
-      <h2>2. 我们处理哪些信息</h2>
-      <h3>2.1 你主动录入的内容（本地保存）</h3>
-      <ul>
-        <li>订阅、邮箱、手机号、权益等卡片信息（名称、金额、周期、日期、备注等）</li>
-        <li>账号值、关联关系、付款记录、图标与分类等你自行填写或选择的数据</li>
-        <li>导出/导入时生成或读取的本地备份文件</li>
-      </ul>
-      <p>上述内容默认保存在你的设备本地存储中，用于在 App 内展示与提醒，不会自动同步到我们的服务器。</p>
+    <div class="lang-panel" data-lang="en" hidden>
+      <section class="hero">
+        <h1>Privacy Policy</h1>
+        <p class="meta">Effective November 22, 2026 · iOS app “Shika” (拾卡)</p>
+        <p class="note">Shika is local-first. Subscriptions, accounts, and benefits stay on your device by default. We do not collect or upload your wallet for our own operations.</p>
+      </section>
+      <article>
+        <h2>1. Who we are</h2>
+        <p>Shika helps you manage subscriptions, accounts, and benefits on iOS. Questions: <a href="mailto:2368071225@qq.com">2368071225@qq.com</a>.</p>
+        <h2>2. Information we process</h2>
+        <h3>2.1 Content you enter (stored locally)</h3>
+        <ul>
+          <li>Cards for subscriptions, email, phone numbers, and benefits</li>
+          <li>Account values, links, payments, icons, and categories</li>
+          <li>Backup files you export or import</li>
+        </ul>
+        <p>This stays on your device and is not automatically synced to our servers.</p>
+        <h3>2.2 Permissions</h3>
+        <ul>
+          <li><strong>Notifications</strong>: local renewal and trial reminders after you allow them. They do not include full account values.</li>
+          <li><strong>Photos</strong>: only the images you pick for icons or card skins. They are not uploaded.</li>
+        </ul>
+        <h3>2.3 Diagnostics</h3>
+        <p>We may receive anonymous or de-identified stability data through Apple (App Store, crash reports). We do not intentionally log full account values.</p>
+        <h3>2.4 Purchases</h3>
+        <p>Payments are processed by Apple. We may receive purchase status and restore information, not your full card number.</p>
+        <h3>2.5 iCloud sync (optional, Pro)</h3>
+        <p>If you turn on iCloud sync, a snapshot is stored in <strong>your own iCloud account</strong> via Apple key-value storage. Apple hosts it. We cannot read it.</p>
+        <h2>3. How we use information</h2>
+        <ul><li>To show your wallet, analysis, reminders, and import/export on device</li><li>To reply when you contact us</li><li>To meet legal duties</li></ul>
+        <h2>4. Storage and backups</h2>
+        <p>You can export a JSON backup that you control. Uninstalling or clearing all data removes the local wallet.</p>
+        <h2>5. Sharing</h2>
+        <p>We do not sell personal information. We do not disclose wallet contents to third parties unless the law requires it or you ask us to.</p>
+        <h2>6. Children</h2>
+        <p>Shika is not directed to children under 13.</p>
+        <h2>7. Your choices</h2>
+        <p>You can turn off notifications, edit or delete records, export a backup, or email us to access, correct, or delete information we actually hold (such as your emails).</p>
+        <h2>8. Scope</h2>
+        <p>This policy applies to the official Shika iOS app.</p>
+        <h2>9. Updates</h2>
+        <p>We may update this policy and will change the date on this page.</p>
+        <h2>10. Contact</h2>
+        <p>Email: <a href="mailto:2368071225@qq.com?subject=Shika%20privacy">2368071225@qq.com</a></p>
+      </article>
+      <footer>© 2026 Shika · <a href="./sub-terms.html">Terms</a> · <a href="./sub-support.html">Support</a></footer>
+    </div>
 
-      <h3>2.5 iCloud 同步（可选，Pro）</h3>
-      <p>若你开启「iCloud 同步」，卡包快照会通过 Apple 的 iCloud 键值存储（NSUbiquitousKeyValueStore）保存在<strong>你自己的 iCloud 账号</strong>中，用于多设备同步。该数据由 Apple 托管，我们无法访问你的 iCloud 内容。你可随时在设置中关闭同步；关闭后本机仍保留本地副本，是否删除云端数据以系统与 Apple 的实际行为为准。</p>
+    <div class="lang-panel" data-lang="ja" hidden>
+      <section class="hero">
+        <h1>プライバシーポリシー</h1>
+        <p class="meta">施行日：2026年11月22日 · iOS アプリ「拾卡（Shika）」</p>
+        <p class="note">拾卡は端末内を優先します。サブスクリプションやアカウントは原則として端末に保存され、運営目的で収集・アップロードしません。</p>
+      </section>
+      <article>
+        <h2>1. 運営者</h2>
+        <p>拾卡はサブスクリプション、アカウント、特典を管理する iOS アプリです。お問い合わせ：<a href="mailto:2368071225@qq.com">2368071225@qq.com</a></p>
+        <h2>2. 取り扱う情報</h2>
+        <h3>2.1 ご自身が入力した内容（端末内）</h3>
+        <p>カード情報、支払い記録、書き出したバックアップは端末に保存され、当社サーバーへ自動同期されません。</p>
+        <h3>2.2 権限</h3>
+        <p>通知は更新・試用終了のローカル通知に使います。写真は選んだアイコンやカード面にのみ使い、アップロードしません。</p>
+        <h3>2.3 診断情報</h3>
+        <p>Apple の仕組みを通じて、匿名または識別しにくい安定性情報を受け取ることがあります。</p>
+        <h3>2.4 購入</h3>
+        <p>決済は Apple が処理します。完全なカード番号は受け取りません。</p>
+        <h3>2.5 iCloud 同期（任意、Pro）</h3>
+        <p>オンにすると、スナップショットは<strong>あなた自身の iCloud</strong> に保存されます。当社は内容を閲覧できません。</p>
+        <h2>3. 利用目的</h2>
+        <p>端末上の機能提供、お問い合わせへの返信、法令対応のためです。</p>
+        <h2>4. 保存とバックアップ</h2>
+        <p>JSON バックアップはご自身で管理します。アンインストールまたは全消去で端末内データは削除されます。</p>
+        <h2>5. 共有</h2>
+        <p>個人情報は販売しません。法令またはご本人の指示がない限り、カード内容を第三者に渡しません。</p>
+        <h2>6. 子ども</h2>
+        <p>13 歳未満を対象にしていません。</p>
+        <h2>7. お客様の選択</h2>
+        <p>通知の停止、記録の削除、バックアップ、メールによる開示・訂正・削除の請求ができます。</p>
+        <h2>10. 連絡先</h2>
+        <p>メール：<a href="mailto:2368071225@qq.com">2368071225@qq.com</a></p>
+      </article>
+      <footer>© 2026 拾卡 Shika · <a href="./sub-terms.html">利用規約</a> · <a href="./sub-support.html">サポート</a></footer>
+    </div>
 
-      <h3>2.2 系统权限相关信息</h3>
-      <ul>
-        <li><strong>通知</strong>：在你授权后，用于续费、试用结束等本地提醒。通知内容尽量只包含服务名与事件日期，不包含完整账号。</li>
-        <li><strong>照片</strong>（如你使用自定义图标）：仅用于你选择的图片作为卡片图标，不会上传。</li>
-      </ul>
-
-      <h3>2.3 设备与诊断信息</h3>
-      <p>我们可能通过 Apple 提供的标准机制（例如 App Store、系统崩溃报告）接收与应用稳定性相关的匿名或去标识化诊断信息。我们不会主动把你的账号完整值写入日志或诊断附件。</p>
-
-      <h3>2.4 购买与会员（如开通）</h3>
-      <p>若你购买拾卡 Pro 或相关订阅，交易由 Apple 处理。我们可能收到购买状态、产品标识与恢复购买所需的凭证信息，用于解锁功能，不会收到你的完整银行卡号。</p>
-
-      <h2>3. 我们如何使用信息</h2>
-      <ul>
-        <li>在设备上提供卡包、分析、提醒、导入导出等功能</li>
-        <li>根据你的设置显示脱敏账号、币种与外观偏好</li>
-        <li>响应你的反馈与支持请求（仅在你主动联系时）</li>
-        <li>履行法律义务，或保护用户与服务安全</li>
-      </ul>
-
-      <h2>4. 存储、安全与备份</h2>
-      <ul>
-        <li>本地数据使用系统提供的文件保护能力写入设备；应用会尽量将本地文件排除在 iCloud 自动备份之外，以降低敏感内容被系统整机备份的风险。</li>
-        <li>若你主动开启 Pro 的 iCloud 同步，同步快照会写入你的 iCloud 私有空间（见 2.5），与系统「整机备份」是不同机制。</li>
-        <li>你可自行导出 JSON 备份。备份文件由你保管；通过隔空投送、邮件、网盘等方式分享备份的风险由你自行控制。</li>
-        <li>卸载应用或使用「清空全部数据」将删除本机卡包内容与相关待发送通知（以系统实际执行为准）。</li>
-      </ul>
-
-      <h2>5. 分享与第三方</h2>
-      <ul>
-        <li>我们不会出售你的个人信息。</li>
-        <li>除非法律要求、保护重大合法权益，或你明确指示（例如你主动分享备份/文本），我们不会向第三方披露你的卡包内容。</li>
-        <li>应用内出现的第三方服务名称与标识仅用于帮助你辨认订阅，不代表我们与这些品牌存在隶属、赞助或合作关系。</li>
-        <li>邮件反馈、系统分享、App Store 评分等功能会调用系统或第三方界面，其处理适用对应服务的规则。</li>
-      </ul>
-
-      <h2>6. 儿童隐私</h2>
-      <p>拾卡面向一般用户管理个人订阅与账号信息，不面向 13 岁以下儿童提供服务。若你认为我们可能在不知情的情况下处理了儿童的个人信息，请联系我们，我们将尽快核查并处理。</p>
-
-      <h2>7. 你的选择</h2>
-      <ul>
-        <li>可在系统设置中关闭通知权限</li>
-        <li>可随时编辑、删除单条记录，或清空全部本地数据</li>
-        <li>可通过导出备份自行迁移或留存数据</li>
-        <li>可通过邮件联系我们行使适用法律下的查阅、更正、删除等权利（针对我们实际控制的信息，例如你发来的邮件内容）</li>
-      </ul>
-
-      <h2>8. 跨境与适用范围</h2>
-      <p>拾卡的核心数据默认留在你的设备。若你通过邮件等方式主动向我们发送信息，该信息可能在我们处理支持请求所在的地区被访问。本政策适用于官方发布的拾卡 iOS 应用。</p>
-
-      <h2>9. 政策更新</h2>
-      <p>我们可能更新本政策。重大变更将通过应用内说明、本页面更新日期或其他合理方式提示。继续使用应用即表示你了解更新后的政策；如你不同意，请停止使用并删除应用内数据。</p>
-
-      <h2>10. 联系我们</h2>
-      <p>邮箱：<a href="mailto:feedback@shika.app?subject=%E6%8B%BE%E5%8D%A1%E9%9A%90%E7%A7%81%E9%97%AE%E9%A2%98">feedback@shika.app</a><br>
-      支持页面：<a href="./sub-support.html">sub-support.html</a></p>
-    </article>
-
-    <footer>© 2026 拾卡 Shika · <a href="./sub-terms.html">使用条款</a> · <a href="./sub-support.html">支持</a></footer>
+    <div class="lang-panel" data-lang="ko" hidden>
+      <section class="hero">
+        <h1>개인정보 처리방침</h1>
+        <p class="meta">시행일: 2026년 11월 22일 · iOS 앱 「拾卡(Shika)」</p>
+        <p class="note">拾卡는 기기에 저장하는 것을 기본으로 합니다. 구독과 계정 기록은 기본적으로 기기에 있으며, 운영 목적으로 수집하거나 업로드하지 않습니다.</p>
+      </section>
+      <article>
+        <h2>1. 운영자</h2>
+        <p>拾卡는 구독, 계정, 혜택을 관리하는 iOS 앱입니다. 문의: <a href="mailto:2368071225@qq.com">2368071225@qq.com</a></p>
+        <h2>2. 처리하는 정보</h2>
+        <h3>2.1 직접 입력한 내용(기기 저장)</h3>
+        <p>카드, 결제 기록, 백업 파일은 기기에 저장되며 당사 서버로 자동 동기화되지 않습니다.</p>
+        <h3>2.2 권한</h3>
+        <p>알림은 갱신·체험 종료 알림에 사용합니다. 사진은 선택한 아이콘·카드에만 쓰며 업로드하지 않습니다.</p>
+        <h3>2.3 진단</h3>
+        <p>Apple이 제공하는 경로로 익명 또는 비식별 안정성 정보를 받을 수 있습니다.</p>
+        <h3>2.4 구매</h3>
+        <p>결제는 Apple이 처리합니다. 전체 카드 번호는 받지 않습니다.</p>
+        <h3>2.5 iCloud 동기화(선택, Pro)</h3>
+        <p>켜면 스냅샷이 <strong>본인 iCloud 계정</strong>에 저장됩니다. 당사는 내용을 볼 수 없습니다.</p>
+        <h2>3. 이용 목적</h2>
+        <p>기기 기능 제공, 문의 답변, 법적 의무 이행입니다.</p>
+        <h2>5. 제3자 제공</h2>
+        <p>개인정보를 판매하지 않습니다. 법 또는 본인 요청이 없으면 카드 내용을 제3자에게 제공하지 않습니다.</p>
+        <h2>6. 아동</h2>
+        <p>만 13세 미만을 대상으로 하지 않습니다.</p>
+        <h2>10. 연락처</h2>
+        <p>이메일: <a href="mailto:2368071225@qq.com">2368071225@qq.com</a></p>
+      </article>
+      <footer>© 2026 拾卡 Shika · <a href="./sub-terms.html">이용약관</a> · <a href="./sub-support.html">지원</a></footer>
+    </div>
   </div>
+  <script src="./i18n.js"></script>
 </body>
 </html>
