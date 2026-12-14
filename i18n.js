@@ -9,25 +9,25 @@
   };
   var TITLES = {
     privacy: {
-      "zh-CN": "隐私政策 · 拾卡",
-      "zh-TW": "隱私政策 · 拾卡",
-      en: "Privacy Policy · Shika",
-      ja: "プライバシーポリシー · 拾卡",
-      ko: "개인정보 처리방침 · 拾卡"
+      "zh-CN": "隐私政策 · SubCard",
+      "zh-TW": "隱私政策 · SubCard",
+      en: "Privacy Policy · SubCard",
+      ja: "プライバシーポリシー · SubCard",
+      ko: "개인정보 처리방침 · SubCard"
     },
     terms: {
-      "zh-CN": "使用条款 · 拾卡",
-      "zh-TW": "使用條款 · 拾卡",
-      en: "Terms of Use · Shika",
-      ja: "利用規約 · 拾卡",
-      ko: "이용약관 · 拾卡"
+      "zh-CN": "使用条款 · SubCard",
+      "zh-TW": "使用條款 · SubCard",
+      en: "Terms of Use · SubCard",
+      ja: "利用規約 · SubCard",
+      ko: "이용약관 · SubCard"
     },
     support: {
-      "zh-CN": "支持与帮助 · 拾卡",
-      "zh-TW": "支援與說明 · 拾卡",
-      en: "Support · Shika",
-      ja: "サポート · 拾卡",
-      ko: "지원 · 拾卡"
+      "zh-CN": "支持与帮助 · SubCard",
+      "zh-TW": "支援與說明 · SubCard",
+      en: "Support · SubCard",
+      ja: "サポート · SubCard",
+      ko: "지원 · SubCard"
     }
   };
 

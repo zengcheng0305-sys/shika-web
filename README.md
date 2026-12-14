@@ -1,4 +1,4 @@
-# 拾卡官网 / 法律页面
+# SubCard 官网 / 法律页面
 
 GitHub Pages 静态站，供 App Store / TestFlight 使用：
 
