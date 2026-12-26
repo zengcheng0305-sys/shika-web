@@ -84,7 +84,7 @@
         <h3>2.4 购买与会员（如开通）</h3>
         <p>若你购买 SubCard Pro 或相关订阅，交易由 Apple 处理。我们可能收到购买状态、产品标识与恢复购买所需的凭证信息，用于解锁功能，不会收到你的完整银行卡号。</p>
         <h3>2.5 iCloud 同步（可选，Pro）</h3>
-        <p>若你开启「iCloud 同步」，卡包快照会通过 Apple 的 iCloud 键值存储保存在<strong>你自己的 iCloud 账号</strong>中，用于多设备同步。该数据由 Apple 托管，我们无法访问。你可随时在设置中关闭同步；关闭后本机仍保留本地副本。</p>
+        <p>开启同步后，新版将卡包快照和相关设置保存在你个人 iCloud 的 CloudKit 私有数据库中，占用你的 iCloud 空间。旧版使用 iCloud 键值存储，新版可能读取旧快照以迁移数据。自定义卡面和文字样式仅保存在本机。关闭同步会保留本机数据。清空本机卡包不会自动删除云端快照或本机迁移备份。</p>
         <h3>2.6 应用锁定（Pro，可选）</h3>
         <p>若你开启应用锁定，SubCard 会调用 iOS 系统的 Face ID、Touch ID 或设备密码验证身份。验证完全由系统完成，SubCard 不会读取、保存或上传任何生物识别信息。</p>
         <h3>2.7 偏好设置与示范数据</h3>
@@ -158,7 +158,7 @@
         <h3>2.4 購買與會員</h3>
         <p>交易由 Apple 處理。我們可能收到購買狀態與恢復購買所需憑證，不會收到完整卡號。</p>
         <h3>2.5 iCloud 同步（可選，Pro）</h3>
-        <p>若你開啟 iCloud 同步，卡包快照會存在<strong>你自己的 iCloud 帳號</strong>，由 Apple 託管，我們無法存取。</p>
+        <p>開啟同步後，新版將卡包快照及相關設定存入個人 iCloud 的 CloudKit 私有資料庫，使用你的 iCloud 空間。新版可能讀取舊版 iCloud 鍵值儲存中的快照以移轉資料。自訂卡面與文字樣式僅存於本機。關閉同步會保留本機資料。清空本機卡包不會自動刪除雲端快照或本機移轉備份。</p>
         <h3>2.6 應用程式鎖定（Pro，可選）</h3>
         <p>若你開啟應用程式鎖定，SubCard 會呼叫 iOS 系統的 Face ID、Touch ID 或裝置密碼驗證身分。驗證完全由系統完成，SubCard 不會讀取、儲存或上傳任何生物辨識資訊。</p>
         <h3>2.7 偏好設定與示範資料</h3>
@@ -212,7 +212,7 @@
         <h3>2.4 Purchases</h3>
         <p>Payments are processed by Apple. We may receive purchase status and restore information, not your full card number.</p>
         <h3>2.5 iCloud sync (optional, Pro)</h3>
-        <p>If you turn on iCloud sync, a snapshot is stored in <strong>your own iCloud account</strong> via Apple key-value storage. Apple hosts it. We cannot read it.</p>
+        <p>With sync enabled, newer versions store wallet snapshots and related settings in your private CloudKit database, using your iCloud storage. They may read snapshots from older versions in iCloud key-value storage for migration. Custom card designs and text styles stay on your device. Turning off sync keeps local data. Clearing your local wallet does not automatically remove cloud snapshots or local migration backups.</p>
         <h3>2.6 App lock (Pro, optional)</h3>
         <p>If you turn on app lock, the app asks iOS to verify you with Face ID, Touch ID or your device passcode. Verification is handled entirely by the system; the app never reads, stores or uploads any biometric data.</p>
         <h3>2.7 Preferences and sample data</h3>
@@ -258,7 +258,7 @@
         <h3>2.4 購入</h3>
         <p>決済は Apple が処理します。完全なカード番号は受け取りません。</p>
         <h3>2.5 iCloud 同期（任意、Pro）</h3>
-        <p>オンにすると、スナップショットは<strong>あなた自身の iCloud</strong> に保存されます。当社は内容を閲覧できません。</p>
+        <p>同期を有効にすると、新版ではウォレットのスナップショットと関連設定を個人の CloudKit プライベートデータベースに保存し、iCloud 容量を使用します。移行のため旧版の iCloud キー値ストレージを読み取る場合があります。カスタムカード画像と文字スタイルは端末内にのみ保存します。同期をオフにしても端末のデータは残ります。端末のウォレットを消去してもクラウドのスナップショットや端末の移行用バックアップは自動削除されません。</p>
         <h3>2.6 アプリロック（Pro、任意）</h3>
         <p>アプリロックをオンにすると、iOS の Face ID、Touch ID、またはデバイスのパスコードで本人確認を行います。認証はすべてシステムが行い、生体情報を読み取ったり、保存・アップロードしたりすることはありません。</p>
         <h3>2.7 設定とサンプルデータ</h3>
@@ -300,7 +300,7 @@
         <h3>2.4 구매</h3>
         <p>결제는 Apple이 처리합니다. 전체 카드 번호는 받지 않습니다.</p>
         <h3>2.5 iCloud 동기화(선택, Pro)</h3>
-        <p>켜면 스냅샷이 <strong>본인 iCloud 계정</strong>에 저장됩니다. 당사는 내용을 볼 수 없습니다.</p>
+        <p>동기화를 켜면 새 버전은 지갑 스냅샷과 관련 설정을 개인 CloudKit 비공개 데이터베이스에 저장하며 iCloud 공간을 사용합니다. 이전을 위해 구버전의 iCloud 키 값 저장소에서 스냅샷을 읽을 수 있습니다. 사용자 지정 카드 이미지와 글자 스타일은 기기에만 저장됩니다. 동기화를 꺼도 기기 데이터는 유지됩니다. 기기에서 지갑을 비워도 클라우드 스냅샷이나 기기의 이전용 백업은 자동 삭제되지 않습니다.</p>
         <h3>2.6 앱 잠금(Pro, 선택)</h3>
         <p>앱 잠금을 켜면 iOS의 Face ID, Touch ID 또는 기기 암호로 본인을 확인합니다. 인증은 전적으로 시스템이 처리하며 앱은 생체 정보를 읽거나 저장·업로드하지 않습니다.</p>
         <h3>2.7 환경설정과 샘플 데이터</h3>
